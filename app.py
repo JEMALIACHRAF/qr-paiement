@@ -156,9 +156,9 @@ with left:
                     unsafe_allow_html=True)
         with st.form("qr_form", border=False):
             c1, c2 = st.columns(2)
-            prenom = c1.text_input("Prenom", placeholder="Tarik")
-            nom = c2.text_input("Nom", placeholder="Irrou")
-            rib = st.text_input("RIB (24 chiffres)", placeholder="007 780 0006632300402760 76",
+            prenom = c1.text_input("Prenom", placeholder="Prenom du beneficiaire")
+            nom = c2.text_input("Nom", placeholder="Nom du beneficiaire")
+            rib = st.text_input("RIB (24 chiffres)", placeholder="24 chiffres, commence par 007",
                                 max_chars=40)
             submitted = st.form_submit_button("Generer le QR code", width="stretch")
 

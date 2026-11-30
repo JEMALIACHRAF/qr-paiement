@@ -6,7 +6,7 @@ Sortie  : PNG avec carte sombre, coins violets, logo au centre, legende.
 
 Usage CLI :
     python3 qr_simple.py                       # saisie interactive
-    python3 qr_simple.py "Tarik" "Irrou" 007780000663230040276076
+    python3 qr_simple.py "Prenom" "Nom" <RIB 24 chiffres>
     python3 qr_simple.py ... --logo logo_simple.png   # vrai logo (PNG)
 
 Utilise aussi comme backend par app.py (Streamlit).
